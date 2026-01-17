@@ -1,0 +1,26 @@
+# 待辦事項 (Todo List)
+
+- [x] 1. 專案初始化與建置環境
+    - [x] 使用 Vite 初始化 React + TypeScript 專案
+    - [x] 安裝相依套件 (zustand, p5, react-p5, tailwindcss, vitest, testing-library)
+    - [x] 設定 TailwindCSS
+    - [x] 專案結構整理
+- [x] 2. 核心邏輯與狀態管理
+    - [x] 定義 Todo 資料模型 (TypeScript Interface)
+    - [x] 實作 Zustand Store (add, toggle, remove)
+    - [x] 針對 Store 撰寫單元測試
+- [x] 3. UI 元件開發 (Rich Aesthetics)
+    - [x] 實作全域 Layout 與背景樣式 (深色模式/玻璃擬態)
+    - [x] 開發 TodoInput 元件
+    - [x] 開發 TodoList 與 TodoItem 元件
+    - [x] 整合 UI 互動動畫 (Hover, Transitions)
+    - [x] UI 元件測試
+- [x] 4. p5.js 特效整合
+    - [x] 建立 BackgroundEffect 元件 (p5 wrapper)
+    - [x] 設計粒子系統 (Particle System)
+    - [x] 實作「完成任務」時的慶祝特效 (Confetti/Fireworks)
+    - [x] 連結 Zustand Store 觸發特效
+- [x] 5. 最終優化與文件
+    - [x] 程式碼整理與註解檢查
+    - [x] 驗證所有測試通過
+    - [x] 更新 README 與相關文件
